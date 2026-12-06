@@ -1,0 +1,6 @@
+{
+  "name": "For My Brother — Birthday Surprise Journey",
+  "description": "An intimate, cinematic multi-step birthday surprise journey celebrating brotherhood, cherished memories, heartfelt letters, and golden celebration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
